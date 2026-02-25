@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Perfil - Serra-mkv</title>
+
+    <!-- CSS interno -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #121212;
+            color: white;
+            text-align: center;
+        }
+    </style>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="profile-card">
+        <!-- CSS en línea -->
+        <h1 style="color: cyan;">¡Hola, soy Serra-mkv!</h1>
+
+        <img src="avatar.png" alt="Mi Avatar" class="avatar">
+
+        <p>Explorador digital y creador de mundos virtuales.</p>
+
+        <form>
+            <label for="name">Nombre/Pseudónimo:</label>
+            <input type="text" id="name" placeholder="Tu pseudónimo" required>
+
+            <label for="email">Email (ficticio):</label>
+            <input type="email" id="email" placeholder="joseramonnmartinezruiz@gmail.com" required>
+
+            <label for="message">Sobre mí:</label>
+            <textarea id="message" placeholder="Describe tu perfil..."></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</body>
+</html>
